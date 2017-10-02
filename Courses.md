@@ -1,4 +1,4 @@
-Schema
+# Schema
 
 string courseDepartment - department offering course
 
