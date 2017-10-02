@@ -14,9 +14,9 @@ bool springAvailable - if class is typically available in spring
 
 bool summerAvailable - if class is typically available in summer
 
-List<course> prerequisites - all prerequisites for class
+List\<course\> prerequisites - all prerequisites for class
 
-List<course> corequisites - all corequisites for class
+List\<course\> corequisites - all corequisites for class
 
 Electives(enum) electives - elective credits fulfilled by class
 * Technical(TECH)
