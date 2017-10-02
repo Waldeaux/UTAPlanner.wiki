@@ -1,6 +1,9 @@
 Schema
+
 string courseDepartment - department offering course
+
 int courseNumber - course number
+
 string courseName - course name, layman's name
 string courseDescription - basic description of course from course catalog
 bool fallAvailable - if class is typically available in fall
