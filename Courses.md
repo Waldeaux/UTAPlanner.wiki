@@ -1,7 +1,6 @@
 Schema
 
 string courseDepartment - department offering course
-
 int courseNumber - course number
 
 string courseName - course name, layman's name
