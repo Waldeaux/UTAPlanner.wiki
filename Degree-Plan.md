@@ -29,3 +29,7 @@ List\<course\> scienceCourses - courses that qualify as science electives
 int philosophyHours - philosophy hours required
 
 List\<course\> philosophyCourses - courses that qualify as philosophy electives
+
+int creativeArtsHours - creative arts hours required
+
+List\<course\> creativeArtsCourses - courses that qualify as creative arts electives
