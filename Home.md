@@ -1,2 +1,2 @@
 [Courses](Courses)
-[Degree Plan](Degree Plan)
+[Degree Plan](degree-plan)
