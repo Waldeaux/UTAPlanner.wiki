@@ -16,16 +16,16 @@ Level(enum) degreeLevel - graduation level of degree
 
 int technicalHours - technical hours required
 
-List<course> technicalCourses - courses that qualify as technical electives
+List\<course\> technicalCourses - courses that qualify as technical electives
 
 int mathHours - math hours required
 
-List<course> mathCourses - courses that qualify as math electives
+List\<course\> mathCourses - courses that qualify as math electives
 
 int scienceHours - science hours required
 
-List<course> scienceCourses - courses that qualify as science electives
+List\<course\> scienceCourses - courses that qualify as science electives
 
 int philosophyHours - philosophy hours required
 
-List<course> philosophyCourses - courses that qualify as philosophy electives
+List\<course\> philosophyCourses - courses that qualify as philosophy electives
