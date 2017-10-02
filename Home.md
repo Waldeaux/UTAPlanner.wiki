@@ -1,6 +1,7 @@
 Welcome to the UTAPlanner wiki!
 
 [Test Link](internal-ref)
+Test Anchor`#internal-ref`
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ac risus interdum, scelerisque urna ut, pharetra risus. Vivamus sit amet orci eu diam rhoncus tempor. Nullam accumsan finibus fermentum. Aliquam tempus, diam id molestie malesuada, sem quam tincidunt magna, non vehicula ante sem eleifend elit. Nam fermentum congue felis. Nulla malesuada ullamcorper quam, eget egestas libero fermentum in. Aliquam vitae leo sed enim tempor condimentum et quis felis. Sed non ipsum fringilla, volutpat lorem eget, molestie sem. Sed sed nibh vulputate, hendrerit ipsum sit amet, aliquam metus.
 
 Praesent tempor mollis sodales. Aliquam blandit odio ac faucibus mattis. Nulla lobortis diam accumsan vulputate sagittis. Nulla arcu ligula, ultricies rutrum rhoncus id, gravida nec ante. Etiam accumsan dui quam, quis condimentum magna mollis a. Proin iaculis velit ac metus dictum, ut vulputate sem finibus. Nam vel felis non diam luctus pharetra a ut nisl. Donec lorem lorem, fringilla eu euismod ut, ullamcorper ac purus. Fusce tempus rhoncus metus eu rutrum. In at faucibus ante. Morbi nec auctor ex, ut aliquet nibh. Ut in turpis semper, finibus risus ac, ultricies neque. Maecenas ac gravida leo.
