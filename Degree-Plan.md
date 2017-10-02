@@ -4,7 +4,7 @@ string majorName - descriptive name of major, e.g. Computer Science
 
 int majorID - unique identifier for major
 
-list<course> requiredCourses - all courses that a graduate MUST have completed
+list\<course\> requiredCourses - all courses that a graduate MUST have completed
 
 Designation(enum) graduateDesignation - degree plan classification, e.g. Science
 
